@@ -1,1 +1,3 @@
-- [ ]  Rename to "Legends of Dota: Redux" instead of "Legends of Dota (darklordABC)"
+- [ ]  Check if it works for illusions, should it?
+- [ ] Does it work with multicast? 
+- [ ] Does it trigger aftershock, essence aura? Should it?
