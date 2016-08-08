@@ -1,1 +1,1 @@
-test
+- [ ]  Rename to "Legends of Dota: Redux" instead of "Legends of Dota (darklordABC)"
