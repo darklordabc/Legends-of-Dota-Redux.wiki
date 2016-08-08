@@ -1,3 +1,6 @@
-- [ ]  Check if it works for illusions, should it?
+- [ ] Check if it works for illusions, should it?
 - [ ] Does it work with multicast? 
-- [ ] Does it trigger aftershock, essence aura? Should it?
+- [ ] Does it trigger aftershock or essence aura? Should it?
+- [ ] Does it trigger magic-stick charge?
+- [ ] Add it to the categories it belongs too. See [Flags.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/flags.kv)
+- [ ] Should it have a price for balance mode? See [Balance_mode.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/balance_mode.kv)
