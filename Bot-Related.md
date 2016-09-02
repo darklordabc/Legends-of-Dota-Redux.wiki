@@ -1,1 +1,2 @@
 ### Bot Ability Priority List
+[This sheet](https://docs.google.com/spreadsheets/d/16PE09nbSv7auNwEWggJi4vN1ByIFFy33iCq7BP5DCVo/edit?usp=sharing) shows the ranking of each ability from the POV of the individual bots. They will always attempt to pick the highest ranked ability. Bot are forced to choose their lower priority abilities when their top picsks are blocked by either troll combos, OP bans, LoD bans, Invisibility bans, Unique skill option, single draft limited heroes and Maximum Ultimates being lowered. 
