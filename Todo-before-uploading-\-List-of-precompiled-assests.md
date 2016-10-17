@@ -11,3 +11,7 @@ _src\game\panorama\layout\custom_game\dev_messagel_c_
 
 Flags:<br>
 _src\game\panorama\images\custom_game\flags_
+
+All Random Build selector menu:<br>
+_src/game/panorama/layout/custom_game/all_random_build.vxml_c_<br>
+_src/game/panorama/scripts/custom_game/all_random_build.vjs_c_
