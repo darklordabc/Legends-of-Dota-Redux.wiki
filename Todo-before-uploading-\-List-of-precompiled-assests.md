@@ -2,7 +2,7 @@
 2. Scoreboard must be viewed for abilities to appear on them.
 3. Rename "loading_screens_DISABLED" to "loading_screens". The folder is located here "\src\content\panorama\images\custom_game"
 
-**Things that are precompiled:**
+**Things that are precompiled: Precompiled files are copied over in the [mklinking](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/script_generator/dirs.json#L65) process**
 
 Message from developer:<br>
 _src\game\panorama\layout\custom_game\dev_messagel_c_
