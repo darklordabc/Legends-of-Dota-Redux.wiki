@@ -8,8 +8,8 @@
 
 **Things that are precompiled:**
 
-Message from developer:
-_src\game\panorama\layout\custom_game\dev_message.vxml_c_
+Message from developer:<br>
+_src\game\panorama\layout\custom_game\dev_messagel_c_
 
-Flags:
+Flags:<br>
 _src\game\panorama\images\custom_game\flags_
