@@ -1,1 +1,1 @@
-[Todo before uploading \ List of precompiled assests](https://github.com/darklordabc/Legends-of-Dota-Redux/wiki/Things-that-need-to-be-used-at-least-once-before-uploading-to-workshop)
+[Todo before uploading \ List of precompiled assests](https://github.com/darklordabc/Legends-of-Dota-Redux/wiki/Todo-before-uploading-%5C-List-of-precompiled-assests)
