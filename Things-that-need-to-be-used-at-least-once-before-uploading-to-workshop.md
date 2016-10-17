@@ -5,3 +5,9 @@
 5. Rename "loading_screens_DISABLED" to "loading_screens". The folder is located here "\src\content\panorama\images\custom_game"
 6. All Random Build Selector menu from the "All Random" gamemode has to be seen once
 7. Uncomment the line in custom_ui_manifest.xml and go to changelog ingame to compile images.
+
+Things that are precompiled:
+Message from developer:
+_src\game\panorama\layout\custom_game\dev_message.vxml_c_
+Flags:
+_src\game\panorama\images\custom_game\flags_
