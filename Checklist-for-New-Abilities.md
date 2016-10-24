@@ -4,3 +4,4 @@
 - [ ] Does it trigger magic-stick charge?
 - [ ] Add it to the categories it belongs too. See [Flags.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/flags.kv)
 - [ ] Should it have a price for balance mode? See [Balance_mode.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/balance_mode.kv)
+- [ ] If its a Passive it, does it check for when Passives are disabled and then disable itself?
