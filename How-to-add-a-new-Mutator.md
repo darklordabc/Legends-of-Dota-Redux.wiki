@@ -8,5 +8,7 @@ For this example, I'm using the example of creating a mutator for duels.
 
 4. Add an entry for the mutator in the addon_english file (and Russian and Chinese optionally), so that the mutator has a name.
 
-Please see the commit below for a real life example of adding a mutator. Or feel free to improve this wiki entry if you find it lacking. 
-https://github.com/darklordabc/Dota-2-Redux/pull/454/commits/6f91f997a3ceba1c86eddfb5e81a20d7165070f1
+Please see the commit below for a real life example of adding a mutator. 
+https://github.com/darklordabc/Dota-2-Redux/pull/454/commits/6f91f997a3ceba1c86eddfb5e81a20d7165070f1 also this commit about the extrainfo icon https://github.com/darklordabc/Dota-2-Redux/pull/454/commits/b8915ba1c9a8c241af21802c40a6394d34700984
+
+Feel free to improve this wiki entry if you find it lacking. 
