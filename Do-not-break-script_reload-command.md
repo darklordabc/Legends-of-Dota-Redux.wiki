@@ -3,8 +3,12 @@
 It has most recently been fixed in this PR https://github.com/darklordabc/Dota-2-Redux/pull/472
 
 ### Wrong way
-`if modifier_npc_dota_hero_alchemist_perk == nil then modifier_npc_dota_hero_alchemist_perk = class({}) end`
+```lua
+if modifier_npc_dota_hero_alchemist_perk == nil then modifier_npc_dota_hero_alchemist_perk = class({}) end
+```
 
 It causes crash for unknown reason. May be because we are trying to modify already linked modifier and then link it once again.
 ### Correct way
-`modifier_npc_dota_hero_alchemist_perk = class({})`
+```lua
+modifier_npc_dota_hero_alchemist_perk = class({})
+```
