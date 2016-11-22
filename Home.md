@@ -2,3 +2,4 @@
 
 ### Tutorials:
 [How to add a new Mutator to the GUI](https://github.com/darklordabc/Dota-2-Redux/wiki/How-to-add-a-new-Mutator)
+[How to break the "script_reload" function](https://github.com/darklordabc/Dota-2-Redux/wiki/Do-not-break-script_reload-command)
