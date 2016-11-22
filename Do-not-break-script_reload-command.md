@@ -2,5 +2,5 @@
 
 It has most recently been fixed in this PR https://github.com/darklordabc/Dota-2-Redux/pull/472
 
-Tides says that avoid breaking it: "Don't ever make a check if modifier is already defined.
+@TideSofDarK says that avoid breaking it: "Don't ever make a check if modifier is already defined.
 simply go for `modifier_name = class({})` with no if/then stuff"
