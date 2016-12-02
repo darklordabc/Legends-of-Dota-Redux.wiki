@@ -1,0 +1,3 @@
+The game uses two different method of saving and loading. The one for the game settings saves to an amazon cloud server, the one for bans saved to local storage. To test the bans one in tools mode, you need to create a folder called "tools" in the scripts folder, otherwise it will generate an error.
+
+The local storage one is based on a library by sinz, that uses scaleform, there is a chance this will become redundant in upcoming patches if valve decides to ditch scalefroam and focus on Panorama. 
