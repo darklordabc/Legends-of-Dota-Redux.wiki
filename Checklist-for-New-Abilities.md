@@ -3,5 +3,6 @@
 - [ ] Does it trigger aftershock or essence aura? Should it?
 - [ ] Does it trigger magic-stick charge?
 - [ ] Is it a stun, is it an attack modifier, is it a support ability? Check the skills categories and add it to the categories it belongs too. See [Flags.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/flags.kv)
+- [ ] Is it a lighting ability, does it summon creatores? Check the perk categories and add it to the appropriate perk. 
 - [ ] Should it have a price for balance mode? See [Balance_mode.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/balance_mode.kv)
 - [ ] If its a Passive it, does it check for when Passives are disabled and then disable itself?
