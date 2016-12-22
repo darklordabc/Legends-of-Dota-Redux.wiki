@@ -1,5 +1,6 @@
 - [ ] Check if it works for illusions, should it?
 - [ ] Does it work with multicast? 
+- [ ] Is it purgeable? If not it should specifically be set not to be purgeable, sometimes abilities default to being purgeable. 
 - [ ] Does it trigger aftershock or essence aura? Should it?
 - [ ] Does it trigger magic-stick charge?
 - [ ] Is it a stun, is it an attack modifier, is it a support ability? Check the skills categories and add it to the categories it belongs too. See [Flags.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/flags.kv)
