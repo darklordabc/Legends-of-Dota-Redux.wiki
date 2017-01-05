@@ -1,0 +1,1 @@
+You need to compile them first in the tools mode, or else they will appear missing when you upload.
