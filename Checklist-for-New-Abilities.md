@@ -3,6 +3,7 @@
 - [ ] Is it purgeable? Should it be? If not it should specifically be set not to be purgeable, sometimes abilities default to being purgeable. 
 - [ ] Does it trigger aftershock or essence aura? Should it?
 - [ ] Does it trigger magic-stick charge?
+- [ ] Is it Aghamnin upgradeable? If so does it have "\n\n Upgradeable by Aghanim's Scepter" in its description? Have you added ""HasScepterUpgrade" "1"" to npc_abilities_custom? Has it got "_aghanim_description" text to show what gets upgraded? Have you added it to the "upgradeable" group in flags.kv?
 - [ ] Is it a stun, is it an attack modifier, is it a support ability? Check the skills categories and add it to the categories it belongs too. See [Flags.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/flags.kv)
 - [ ] Is it a lighting ability, does it summon creatores? Check the perk categories and add it to the appropriate perk. 
 - [ ] Should it have a price for balance mode? See [Balance_mode.kv](https://github.com/darklordabc/Legends-of-Dota-Redux/blob/develop/src/game/scripts/kv/balance_mode.kv)
