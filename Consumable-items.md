@@ -1,4 +1,6 @@
 You only need to make the modifier and declare it with GetIntrinsicModifier()
+The modifier guidelines can be copied from any other modifier based on consumable items.
+
 Require this file
 require("abilities/items/consumable_baseclass")
 LinkLuaModifier("modifier_my_modifier",abilities/items/MYFILE.lua",LUA_MODIFIER_MOTION_NONE)
